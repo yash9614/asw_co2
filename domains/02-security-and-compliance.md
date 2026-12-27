@@ -5,6 +5,25 @@
 
 ## Task 2.1: Understand the AWS shared responsibility model
 
+```mermaid
+flowchart TB
+    subgraph AWS["AWS Responsibility (of the cloud)"]
+        A1[Physical security]
+        A2[Hardware / Hypervisor]
+        A3[Managed service infrastructure]
+        A4[Global network]
+    end
+    subgraph Customer["Customer Responsibility (in the cloud)"]
+        C1[Data]
+        C2[IAM configuration]
+        C3[OS & application config<br>on EC2]
+        C4[Encryption choices]
+        C5[Security Groups / NACLs]
+    end
+    AWS --- Shared[Shared Responsibility Model]
+    Customer --- Shared
+```
+
 | Responsibility | AWS (of the cloud) | Customer (in the cloud) |
 |----------------|--------------------|-------------------------|
 | Physical security, hardware, hypervisor | Yes | No |
@@ -54,5 +73,12 @@
 **Common exam distinctions**:
 - Security Groups: instance-level, stateful, allow rules only.
 - Network ACLs: subnet-level, stateless, allow + deny, numbered rules.
+
+```mermaid
+flowchart LR
+    Internet --> NACL[Network ACL<br>Subnet level<br>Stateless]
+    NACL --> SG[Security Group<br>Instance level<br>Stateful]
+    SG --> EC2[EC2 Instance]
+```
 
 **Exam tip**: Almost every security question tests either the Shared Responsibility Model or "which service does X".

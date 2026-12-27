@@ -1,6 +1,6 @@
-# CLF-C02 High-Level Mind Map
+# CLF-C02 High-Level Mind Map & Intuitive Diagrams
 
-Visual overview of the exam domains and key relationships. Use Mermaid-compatible viewers (GitHub, VS Code, Obsidian, etc.).
+Visual overviews of the exam domains and key relationships. Use Mermaid-compatible viewers (GitHub, VS Code, Obsidian, etc.).
 
 ## Domain Overview
 
@@ -58,4 +58,28 @@ flowchart LR
     Customer[Customer Responsibility<br>Data<br>IAM<br>OS/app config<br>Encryption] --- SR
 ```
 
-See `comparisons.md` for detailed tables and `must-know-concepts.md` for high-frequency items.
+## S3 + Lambda Event Pattern
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant S3
+    participant Lambda
+    participant Dest as Destination
+    User->>S3: Upload object
+    S3->>Lambda: Event notification
+    Lambda->>Dest: Process and write result
+```
+
+## Simple VPC Layout
+
+```mermaid
+flowchart TB
+    Internet((Internet)) --> IGW[Internet Gateway]
+    IGW --> Public[Public Subnet]
+    Public --> NAT[NAT Gateway]
+    NAT --> Private[Private Subnet]
+    Private --> Endpoint[VPC Endpoint to S3]
+```
+
+See `comparisons.md` for detailed tables, domain notes for service-specific diagrams, and `must-know-concepts.md` for high-frequency items.

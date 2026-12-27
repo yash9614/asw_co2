@@ -13,6 +13,14 @@
 
 ## Task 3.2: Define the AWS global infrastructure
 
+```mermaid
+flowchart TB
+    Region[Region<br>Geographic area] --> AZ1[Availability Zone 1]
+    Region --> AZ2[Availability Zone 2]
+    Region --> AZ3[Availability Zone 3]
+    Region --> Edge[Edge Locations<br>CloudFront / Global Accelerator]
+```
+
 - **Region**: Geographic area containing multiple Availability Zones. Choose for latency, compliance, cost, data residency.
 - **Availability Zone (AZ)**: Isolated data centers within a Region. Use multiple AZs for high availability.
 - **Edge Locations**: Points of presence for CloudFront and Global Accelerator.
@@ -33,7 +41,13 @@
 
 **Instance families** (know high-level purpose): General purpose, Compute optimized, Memory optimized, Storage optimized, Accelerated computing (GPU — key for ML).
 
-**Lambda highlights**: Pay only for compute time, automatic scaling, event sources (S3, API Gateway, EventBridge, etc.), execution role for permissions. Common pattern: S3 event → Lambda processing.
+**Lambda highlights**: Pay only for compute time, automatic scaling, event sources (S3, API Gateway, EventBridge, etc.), execution role for permissions.
+
+```mermaid
+flowchart LR
+    S3[S3 Object Created] -->|Event| Lambda[Lambda Function]
+    Lambda -->|Process| Result[Write to S3 / DynamoDB]
+```
 
 ## Task 3.4: Identify AWS database services
 
@@ -48,6 +62,14 @@
 | Amazon Neptune | Graph | Graph queries |
 
 ## Task 3.5: Identify AWS network services
+
+```mermaid
+flowchart TB
+    IGW[Internet Gateway] --> Public[Public Subnet]
+    Public --> NAT[NAT Gateway]
+    NAT --> Private[Private Subnet]
+    Private --> VPCEnd[VPC Endpoint<br>e.g. S3]
+```
 
 - VPC, public vs private subnets, Internet Gateway, NAT Gateway.
 - Security Groups vs Network ACLs.
@@ -88,6 +110,15 @@
 | Amazon Kinesis | Analytics | Real-time data streaming |
 | Amazon EMR | Analytics | Big data processing (Hadoop / Spark) |
 | Amazon Redshift | Analytics | Cloud data warehouse |
+
+```mermaid
+flowchart LR
+    S3[S3 Data Lake] --> Glue[Glue / Athena]
+    Glue --> Redshift[Redshift]
+    S3 --> SageMaker[SageMaker]
+    SageMaker --> QuickSight[QuickSight]
+    S3 -->|Events| Lambda[Lambda]
+```
 
 **Modern data/ML stack pattern**: **S3 data lake** → Glue / Athena / Redshift for analytics → SageMaker for modeling → QuickSight for visualization. Lambda often sits in the middle for event-driven processing.
 
