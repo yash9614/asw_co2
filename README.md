@@ -28,10 +28,10 @@ Amalgamated and refined from high-quality open-source notes, the official AWS ex
 
 ## Recommended Study Path (2–4 Weeks)
 
-1. **Days 1–5**: Domain 3 (services catalog) — largest domain. Build service → use-case mapping.
+1. **Days 1–5**: Domain 3 (services catalog) — largest domain. Build service → use-case mapping. Review `comparisons.md` and `mind-map.md`.
 2. **Days 6–9**: Domain 2 (security) — Shared Responsibility Model is tested constantly.
 3. **Days 10–12**: Domain 1 (concepts) + Domain 4 (billing).
-4. **Final days**: Cheatsheet review, practice questions, weak-area drills, hands-on projects.
+4. **Final days**: Cheatsheet + `high-yield-from-practice.md` review, practice questions, weak-area drills, hands-on projects.
 
 ## Repository Structure
 
@@ -42,7 +42,10 @@ Amalgamated and refined from high-quality open-source notes, the official AWS ex
 │   ├── 02-security-and-compliance.md
 │   ├── 03-cloud-technology-and-services.md
 │   └── 04-billing-pricing-and-support.md
-├── must-know-concepts.md             # Highlighted: Lambda, S3, CLI, Billing, MCP Server
+├── mind-map.md                        # Visual overview (Mermaid)
+├── comparisons.md                      # High-yield tables (SG vs NACL, S3 classes, EC2 pricing, etc.)
+├── high-yield-from-practice.md         # Recurring themes & traps from practice sets
+├── must-know-concepts.md               # Lambda, S3, CLI, Billing, MCP Server + expanded high-yield
 ├── cheatsheet.md
 ├── practice-questions.md
 ├── projects-for-ml-ai-aspirants.md
@@ -58,11 +61,11 @@ Amalgamated and refined from high-quality open-source notes, the official AWS ex
 - Know the **Shared Responsibility Model** cold (shifts by service type: EC2 vs RDS vs Lambda/S3).
 - Understand **global infrastructure** (Regions, AZs, Edge Locations) and data residency.
 - Differentiate pricing models (especially EC2 On-Demand / Reserved / Spot / Savings Plans).
-- **For DS/ML/AI/DA aspirants**: Prioritize **S3** (data lakes), **Lambda** (event-driven processing), Athena, Glue, Redshift, SageMaker, Bedrock, and related services. See `must-know-concepts.md` for focused coverage of Lambda, S3, AWS CLI, Billing, and the AWS MCP Server.
+- **For DS/ML/AI/DA aspirants**: Prioritize **S3** (data lakes), **Lambda** (event-driven processing), Athena, Glue, Redshift, SageMaker, Bedrock, and related services. See `must-know-concepts.md` for focused coverage.
 
 ## Practice Questions
 
-The `practice-questions.md` file contains cleaned, high-yield questions extracted and analyzed from the 8 practice sets (set-1.pdf – set-8.pdf) in the shared Google Drive folder. Approximately 245 questions were present across the sets. The repository version focuses on representative examples aligned to the four domains with clear explanations.
+The `practice-questions.md` file contains cleaned, high-yield questions extracted and analyzed from the 8 practice sets (set-1.pdf – set-8.pdf) in the shared Google Drive folder. Approximately 245 questions were present across the sets. Pair with `high-yield-from-practice.md` for recurring themes and trap answers.
 
 ## Related Repository
 

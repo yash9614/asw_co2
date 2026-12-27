@@ -15,7 +15,7 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 - Static website hosting.
 - Data lake pattern: raw zone → processed zone.
 
-**Exam tip**: S3 is the default answer for durable object storage, data lakes, static content, and backups.
+**Exam tip**: S3 is the default answer for durable object storage, data lakes, static content, and backups. See `comparisons.md` for the full storage-class table.
 
 ## 2. AWS Lambda
 
@@ -52,10 +52,10 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 
 **Core tools**:
 - **AWS Cost Explorer**: Visualize and analyze costs and usage.
-- **AWS Budgets**: Set alerts and budgets.
-- **Cost and Usage Report (CUR)**: Detailed billing data.
+- **AWS Budgets**: Set alerts and budgets (can trigger actions).
+- **Cost and Usage Report (CUR)**: Detailed billing data (often queried with Athena).
 - **AWS Pricing Calculator**: Estimate costs before deployment.
-- **AWS Organizations + Consolidated Billing**: Single bill across accounts + volume discounts.
+- **AWS Organizations + Consolidated Billing**: Single bill across accounts + volume discounts + SCPs.
 - **Cost Allocation Tags**: Attribute costs to projects, teams, or environments.
 - **AWS Free Tier**: 12-month, Always Free, and Trials.
 
@@ -64,7 +64,7 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 - Data transfer: Inbound free; outbound charged.
 - S3: Storage + requests + data transfer out.
 
-**Exam tip**: Spot for interruptible/batch/ML training; Organizations for multi-account cost separation; tags for allocation.
+**Exam tip**: Spot for interruptible/batch/ML training; Organizations for multi-account cost separation; tags for allocation. See `comparisons.md` for the EC2 pricing table.
 
 ## 5. AWS MCP Server (Model Context Protocol)
 
@@ -80,13 +80,15 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 
 **Relevance**: Bridges generative AI assistants (Kiro, Amazon Q, external agents) with AWS operations. Important for modern AI-assisted development workflows.
 
-## 6. Other High-Yield Concepts (Quick Reference)
+## 6. Other High-Yield Concepts (Expanded)
 
 | Concept | Why it matters |
 |---------|----------------|
-| **IAM Roles** | Preferred over long-term keys; temporary credentials via STS |
-| **Security Groups** | Instance-level stateful firewall |
-| **VPC** | Isolated network; public vs private subnets |
+| **Shared Responsibility Model** | Constantly tested; boundary shifts by service type |
+| **IAM Roles + STS** | Preferred over long-term keys; temporary credentials |
+| **Security Groups vs NACLs** | Stateful vs stateless; instance vs subnet |
+| **Well-Architected Framework** | Pillars and design principles (reliability, cost, ops excellence) |
+| **CAF perspectives** | Business, People, Governance, Platform, Security, Operations |
 | **CloudFormation** | Infrastructure as Code |
 | **CloudTrail** | API activity logging (audit) |
 | **CloudWatch** | Metrics, logs, alarms |
@@ -96,6 +98,8 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 | **Glue** | ETL and data catalog |
 | **SageMaker** | Build, train, deploy ML models |
 | **Bedrock** | Serverless foundation models via API |
+| **VPC endpoints** | Private access to S3 and other services without Internet Gateway |
+| **Organizations + SCPs** | Multi-account guardrails and consolidated billing |
 
 ## Recommended Hands-on Practice
 
@@ -105,4 +109,4 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 4. Set a Budget alert and explore Cost Explorer.
 5. (Optional) Connect an MCP-compatible client to the AWS MCP Server and run a simple AWS query through an agent.
 
-These concepts appear repeatedly on the CLF-C02 exam and form the foundation of almost every production data and AI workload on AWS.
+These concepts appear repeatedly on the CLF-C02 exam and form the foundation of almost every production data and AI workload on AWS. Pair with `high-yield-from-practice.md` and `comparisons.md` for maximum retention.
