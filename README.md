@@ -2,7 +2,7 @@
 
 **Production-ready, industry-standard study materials for the AWS Certified Cloud Practitioner exam (CLF-C02).**
 
-Amalgamated and refined from high-quality open-source notes and the official AWS exam guide. Optimized for clarity, exam relevance, and practical value for Data Science / ML / AI / Data Analytics aspirants.
+Amalgamated and refined from high-quality open-source notes and the official AWS exam guide. Optimized for clarity, exam relevance, and practical value for Data Science / ML / AI / Data Analytics aspirants. Complements the companion repo for **AWS Certified AI Practitioner (AIF-C01)**.
 
 ## Exam Overview
 
@@ -38,13 +38,15 @@ Amalgamated and refined from high-quality open-source notes and the official AWS
 ```
 ├── README.md
 ├── domains/
-│   ├── 01-cloud-concepts.md          # Tasks 1.1–1.4
-│   ├── 02-security-and-compliance.md  # Tasks 2.1–2.4
-│   ├── 03-cloud-technology-and-services.md  # Tasks 3.1–3.8
-│   └── 04-billing-pricing-and-support.md    # Tasks 4.1–4.3
+│   ├── 01-cloud-concepts.md
+│   ├── 02-security-and-compliance.md
+│   ├── 03-cloud-technology-and-services.md
+│   └── 04-billing-pricing-and-support.md
 ├── cheatsheet.md
 ├── practice-questions.md
 ├── projects-for-ml-ai-aspirants.md
+├── overlaps-with-aif-c01.md          # Cross-exam overlaps with AI Practitioner
+├── interview-and-industry.md          # Interview questions, industrial concepts, must-knows
 ├── resources.md
 └── LICENSE
 ```
@@ -55,7 +57,11 @@ Amalgamated and refined from high-quality open-source notes and the official AWS
 - Know the **Shared Responsibility Model** cold (shifts by service type: EC2 vs RDS vs Lambda/S3).
 - Understand **global infrastructure** (Regions, AZs, Edge Locations) and data residency.
 - Differentiate pricing models (especially EC2 On-Demand / Reserved / Spot / Savings Plans).
-- **For DS/ML/AI/DA aspirants**: Prioritize S3 (data lakes), Athena, Glue, Redshift, SageMaker, Kinesis, QuickSight, and related analytics/AI services under Task 3.7.
+- **For DS/ML/AI/DA aspirants**: Prioritize S3 (data lakes), Athena, Glue, Redshift, SageMaker, Bedrock, Kinesis, QuickSight, and related analytics/AI services under Task 3.7. See also `overlaps-with-aif-c01.md` and `interview-and-industry.md`.
+
+## Related Repository
+
+- Companion notes for **AWS Certified AI Practitioner (AIF-C01)**: [yash9614/asw_co1](https://github.com/yash9614/asw_co1)
 
 ## Disclaimer
 
