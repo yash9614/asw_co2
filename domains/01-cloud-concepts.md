@@ -1,56 +1,56 @@
 # Domain 1: Cloud Concepts (24%)
 
-## 1.1 Benefits of the AWS Cloud
+**Official Tasks**: 1.1 – 1.4
 
-| Benefit | Description | Example |
-|---------|-------------|---------|
-| Trade CapEx for OpEx | Pay only for what you use | No large upfront server purchases |
-| Massive economies of scale | AWS buys at volume → lower prices for you | Lower unit cost than on-prem |
-| Stop guessing capacity | Scale up/down in minutes | Auto Scaling |
-| Increase speed & agility | Provision resources in minutes | Spin up environments for experiments |
-| Stop spending on data centers | Focus on business, not infrastructure | No racking, power, cooling |
-| Go global in minutes | Deploy in multiple Regions easily | Low-latency for global users |
+## Task 1.1: Define the benefits of the AWS Cloud
 
-**Elasticity** vs **Scalability**:
-- Elasticity: Automatic, short-term scaling to match demand.
-- Scalability: Ability to grow over time (vertical or horizontal).
+| Benefit | What it means | Exam signal |
+|---------|---------------|-------------|
+| Trade CapEx for OpEx | Pay for what you use instead of large upfront purchases | No big capital investment |
+| Massive economies of scale | AWS buys at scale → lower unit costs | Lower price than building yourself |
+| Stop guessing capacity | Scale up/down in minutes | Eliminate over/under-provisioning |
+| Increase speed and agility | Resources available in minutes | Faster experimentation and time-to-market |
+| Stop spending on data centers | Focus on business differentiation | No racking, power, cooling |
+| Go global in minutes | Deploy in multiple Regions easily | Low latency + compliance options |
 
-## 1.2 Design Principles — AWS Well-Architected Framework
+**Elasticity** (automatic short-term match to demand) vs **Scalability** (ability to grow over time) vs **Agility** (speed of change).
 
-Six pillars:
+## Task 1.2: Identify design principles of the AWS Cloud
 
-1. **Operational Excellence** — Run and monitor systems, continuous improvement.
-2. **Security** — Protect data, systems, and assets.
-3. **Reliability** — Recover from failures, meet demand.
-4. **Performance Efficiency** — Use computing resources efficiently.
-5. **Cost Optimization** — Avoid unnecessary costs.
-6. **Sustainability** — Minimize environmental impact.
+**AWS Well-Architected Framework — 6 Pillars**:
 
-Key design principles:
+1. Operational Excellence — Operations as code, continuous improvement
+2. Security — Protect data, systems, assets
+3. Reliability — Recover from failures, meet demand
+4. Performance Efficiency — Use resources efficiently
+5. Cost Optimization — Avoid unnecessary spend
+6. Sustainability — Minimize environmental impact
+
+Core design principles:
 - Design for failure
-- Decouple components
+- Decouple components (vs monolithic)
 - Implement elasticity
 - Think parallel
-- Automate (Infrastructure as Code)
+- Automate everything (IaC)
 
-## 1.3 Migration to AWS
+## Task 1.3: Understand the benefits of and strategies for migration to the AWS Cloud
 
-**AWS Cloud Adoption Framework (CAF)** perspectives:
-- Business, People, Governance, Platform, Security, Operations.
+**AWS Cloud Adoption Framework (CAF)** perspectives: Business, People, Governance, Platform, Security, Operations.
 
-Common migration strategies (6 Rs):
+**6 Rs of migration**:
 - Rehost (lift-and-shift)
-- Replatform
-- Repurchase
-- Refactor
+- Replatform (lift-and-reshape)
+- Repurchase (move to SaaS)
+- Refactor / Re-architect
 - Retire
-- Retain
+- Retain (keep on-prem for now)
 
-## 1.4 Cloud Economics
+## Task 1.4: Understand concepts of cloud economics
 
-- Total Cost of Ownership (TCO): Compare on-prem vs cloud.
-- Right-sizing: Match instance size to workload.
-- Managed services reduce operational overhead.
-- Reserved Instances / Savings Plans for predictable workloads.
+- Total Cost of Ownership (TCO) comparison
+- Right-sizing
+- Managed services reduce operational labor
+- Reserved Instances / Savings Plans for steady workloads
+- Spot for interruptible / batch / ML training
 
-**Key Takeaway**: Cloud lets you focus on differentiating your business instead of managing infrastructure.
+**Exam tip**: Questions often contrast traditional IT constraints with cloud benefits.

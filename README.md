@@ -2,7 +2,7 @@
 
 **Production-ready, industry-standard study materials for the AWS Certified Cloud Practitioner exam (CLF-C02).**
 
-Amalgamated from high-quality open-source notes (kananinirav, Thiago-code-lab, Furkan-Gulsen, and official AWS exam guide) and refined for clarity, accuracy, and relevance.
+Amalgamated and refined from high-quality open-source notes and the official AWS exam guide. Optimized for clarity, exam relevance, and practical value for Data Science / ML / AI / Data Analytics aspirants.
 
 ## Exam Overview
 
@@ -11,53 +11,56 @@ Amalgamated from high-quality open-source notes (kananinirav, Thiago-code-lab, F
 | Exam Code | CLF-C02 |
 | Questions | 65 (50 scored + 15 unscored) |
 | Duration | 90 minutes |
-| Passing Score | 700 / 1000 |
+| Passing Score | 700 / 1000 (no penalty for guessing) |
 | Cost | ~$100 USD |
-| Domains | 4 (weighted) |
+| Domains | 4 |
 
-### Domain Weights
+### Domain Weights (Study Priority)
 
-| Domain | Weight | Focus |
-|--------|--------|-------|
-| 1. Cloud Concepts | 24% | Benefits, Well-Architected Framework, migration, economics |
-| 2. Security and Compliance | 30% | Shared Responsibility Model, IAM, security services |
-| 3. Cloud Technology and Services | 34% | Core services (compute, storage, DB, networking, AI/ML) |
-| 4. Billing, Pricing, and Support | 12% | Pricing models, cost tools, support plans |
+| Priority | Domain | Weight | Official Tasks |
+|----------|--------|--------|----------------|
+| 1 | Cloud Technology and Services | 34% | 3.1 – 3.8 |
+| 2 | Security and Compliance | 30% | 2.1 – 2.4 |
+| 3 | Cloud Concepts | 24% | 1.1 – 1.4 |
+| 4 | Billing, Pricing, and Support | 12% | 4.1 – 4.3 |
 
-## Study Path (Recommended 2–4 Weeks)
+**Focus first on Domains 3 and 2** — together they account for 64% of the scored content.
 
-1. **Week 1**: Domains 1 & 2 (foundations + security) — highest ROI with security at 30%.
-2. **Week 2**: Domain 3 (services catalog) — largest domain.
-3. **Week 3**: Domain 4 + full review + practice questions.
-4. **Final**: Practice exams, cheatsheet review, weak-area drills.
+## Recommended Study Path (2–4 Weeks)
+
+1. **Days 1–5**: Domain 3 (services catalog) — largest domain. Build service → use-case mapping.
+2. **Days 6–9**: Domain 2 (security) — Shared Responsibility Model is tested constantly.
+3. **Days 10–12**: Domain 1 (concepts) + Domain 4 (billing).
+4. **Final days**: Cheatsheet review, practice questions, weak-area drills, hands-on projects.
 
 ## Repository Structure
 
 ```
-├── README.md                          # This file
+├── README.md
 ├── domains/
-│   ├── 01-cloud-concepts.md
-│   ├── 02-security-and-compliance.md
-│   ├── 03-cloud-technology-and-services.md
-│   └── 04-billing-pricing-and-support.md
-├── cheatsheet.md                       # Quick revision
-├── projects-for-ml-ai-aspirants.md      # Hands-on projects tailored for Data Science / ML / AI / DA
-├── resources.md                         # Official links + further reading
+│   ├── 01-cloud-concepts.md          # Tasks 1.1–1.4
+│   ├── 02-security-and-compliance.md  # Tasks 2.1–2.4
+│   ├── 03-cloud-technology-and-services.md  # Tasks 3.1–3.8
+│   └── 04-billing-pricing-and-support.md    # Tasks 4.1–4.3
+├── cheatsheet.md
+├── practice-questions.md
+├── projects-for-ml-ai-aspirants.md
+├── resources.md
 └── LICENSE
 ```
 
 ## Key Principles for Success
 
-- Focus on **"which service for which use case"** — not deep implementation.
-- Master the **Shared Responsibility Model** (appears constantly).
-- Understand **global infrastructure** (Regions, AZs, Edge Locations).
-- Know pricing models especially for EC2 (On-Demand, Reserved, Spot, Savings Plans).
-- For DS/ML aspirants: Pay extra attention to S3 (data lakes), Athena, Redshift, SageMaker, Glue, Lambda, and QuickSight.
+- Master **service purpose and use-case matching** (the core of Domain 3).
+- Know the **Shared Responsibility Model** cold (shifts by service type: EC2 vs RDS vs Lambda/S3).
+- Understand **global infrastructure** (Regions, AZs, Edge Locations) and data residency.
+- Differentiate pricing models (especially EC2 On-Demand / Reserved / Spot / Savings Plans).
+- **For DS/ML/AI/DA aspirants**: Prioritize S3 (data lakes), Athena, Glue, Redshift, SageMaker, Kinesis, QuickSight, and related analytics/AI services under Task 3.7.
 
 ## Disclaimer
 
-These notes are for educational purposes only. Always refer to the official AWS exam guide and documentation for the latest information. Not affiliated with Amazon Web Services.
+Educational materials only. Always cross-check with the official AWS exam guide and documentation. Not affiliated with Amazon Web Services.
 
 **Official Exam Guide**: [AWS CLF-C02 Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html)
 
-Happy studying! ⚡
+Last polished: December 2026

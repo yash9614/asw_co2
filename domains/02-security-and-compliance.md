@@ -1,55 +1,58 @@
 # Domain 2: Security and Compliance (30%)
 
-**Highest-weighted domain after Technology. Master this.**
+**Official Tasks**: 2.1 – 2.4  
+**Heavily tested. Master the Shared Responsibility Model.**
 
-## 2.1 Shared Responsibility Model
+## Task 2.1: Understand the AWS shared responsibility model
 
-| Responsibility | AWS | Customer |
-|----------------|-----|----------|
-| Physical security of data centers | Yes | No |
-| Hardware / networking infrastructure | Yes | No |
-| Hypervisor | Yes | No |
+| Responsibility | AWS (of the cloud) | Customer (in the cloud) |
+|----------------|--------------------|-------------------------|
+| Physical security, hardware, hypervisor | Yes | No |
+| Managed service infrastructure (e.g., RDS OS/DB engine) | Yes | No |
 | Operating system (EC2) | No | Yes |
-| Application / data | No | Yes |
-| IAM configuration | No | Yes |
-| Encryption (client-side) | Shared | Shared |
-| Network traffic protection | Shared | Shared |
+| Application code & data | No | Yes |
+| IAM configuration & policies | No | Yes |
+| Network traffic protection (Security Groups, NACLs) | Shared | Shared |
+| Encryption configuration | Shared | Shared |
 
-**Shifts by service**:
-- **EC2**: Customer manages OS, patches, security groups, data.
-- **RDS**: AWS manages OS and DB software; customer manages data and access.
-- **Lambda / S3**: Even less customer responsibility for infrastructure.
+**Shifts by service type**:
+- **EC2**: Customer owns OS patching, security groups, data, applications.
+- **RDS**: AWS owns OS and DB software; customer owns data, access, schema.
+- **Lambda / S3 / DynamoDB**: Minimal infrastructure responsibility for customer.
 
-## 2.2 Security, Governance & Compliance Concepts
+## Task 2.2: Understand AWS Cloud security, governance, and compliance concepts
 
-- **AWS Artifact**: On-demand access to compliance reports (SOC, PCI, ISO, etc.).
-- Encryption: In transit (TLS/SSL) and at rest (KMS, S3 SSE, etc.).
-- Least privilege principle.
-- CloudTrail (API logging), Config (configuration tracking), CloudWatch (metrics/logs).
+- **AWS Artifact**: Download compliance reports (SOC, PCI-DSS, ISO, etc.).
+- Encryption in transit (TLS) and at rest (KMS, S3 SSE, etc.).
+- Least privilege.
+- Auditing: CloudTrail (API calls), Config (configuration history), CloudWatch (metrics/logs).
 
-## 2.3 Access Management
+## Task 2.3: Identify AWS access management capabilities
 
-**IAM components**:
+**IAM core components**:
 - Users, Groups, Roles, Policies.
-- Roles preferred for services and cross-account access (temporary credentials via STS).
-- MFA strongly recommended (especially for root).
-- Root user: Only for specific account-level tasks (close account, change root email, etc.).
+- Prefer **Roles** (temporary credentials via STS) over long-term access keys.
+- MFA (especially for root and privileged users).
+- **Root user**: Limited to specific tasks only (close account, change root email, remove locked resource policies, etc.). Enable MFA and do not use for daily work.
+- **IAM Identity Center** (formerly SSO): Centralized access across accounts and applications.
 
-**IAM Identity Center** (formerly SSO): Centralized access across accounts and applications.
+## Task 2.4: Identify components and resources for security
 
-## 2.4 Security Services (Know the purpose of each)
-
-| Service | Purpose |
-|---------|---------|
-| AWS Shield | DDoS protection (Standard free, Advanced paid) |
-| AWS WAF | Web application firewall (Layer 7) |
-| Amazon GuardDuty | Threat detection |
-| Amazon Inspector | Vulnerability assessment (EC2, containers, Lambda) |
+| Service | Primary purpose |
+|---------|-----------------|
+| AWS Shield | DDoS protection (Standard free; Advanced paid) |
+| AWS WAF | Layer 7 web application firewall |
+| Amazon GuardDuty | Intelligent threat detection |
+| Amazon Inspector | Vulnerability assessment |
 | AWS Security Hub | Centralized security findings |
-| Amazon Macie | Sensitive data discovery in S3 |
-| AWS Secrets Manager | Store & rotate secrets |
+| Amazon Macie | Discover sensitive data in S3 |
+| AWS Secrets Manager | Store and automatically rotate secrets |
 | AWS KMS | Key management |
-| AWS Config | Track configuration changes |
-| Amazon CloudTrail | API activity logging |
+| AWS Config | Track and evaluate configuration changes |
+| Amazon CloudTrail | Log API activity |
 
-**Key Exam Tip**: Security Groups = instance-level, stateful firewall. NACLs = subnet-level, stateless.
+**Common exam distinctions**:
+- Security Groups: instance-level, stateful, allow rules only.
+- Network ACLs: subnet-level, stateless, allow + deny, numbered rules.
+
+**Exam tip**: Almost every security question tests either the Shared Responsibility Model or "which service does X".

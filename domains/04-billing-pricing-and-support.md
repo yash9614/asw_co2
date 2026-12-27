@@ -1,46 +1,46 @@
 # Domain 4: Billing, Pricing, and Support (12%)
 
-## 4.1 Pricing Models
+**Official Tasks**: 4.1 – 4.3
 
-**EC2**:
-- **On-Demand**: Pay per second/hour. Flexible, no commitment.
-- **Reserved Instances**: 1 or 3 year commitment. Significant discount.
-- **Spot Instances**: Spare capacity, up to 90% off. Can be interrupted.
-- **Savings Plans**: Flexible commitment (compute or EC2-specific).
-- **Dedicated Hosts/Instances**: Physical isolation / compliance.
+## Task 4.1: Compare AWS pricing models
 
-**Storage**: Pay for storage used + requests + data transfer out.
+**EC2 / Compute**:
+- **On-Demand**: Pay per second/hour. No commitment. Maximum flexibility.
+- **Reserved Instances**: 1- or 3-year commitment. Significant discount. Various payment options.
+- **Spot Instances**: Spare capacity. Up to ~90% discount. Can be interrupted (ideal for fault-tolerant, batch, or ML training workloads).
+- **Savings Plans**: Flexible commitment (Compute Savings Plans or EC2 Instance Savings Plans).
+- **Dedicated Hosts / Instances**: Physical isolation for compliance or licensing.
 
-**Data Transfer**: Inbound free; outbound charged (varies by service/Region).
+**Storage & data transfer**:
+- Pay for storage used + requests + data transfer **out** of AWS (inbound is free).
+- S3 pricing varies by storage class and retrieval frequency.
 
-## 4.2 Billing & Cost Management Tools
+## Task 4.2: Understand resources for billing, budget, and cost management
 
 | Tool | Purpose |
 |------|---------|
-| AWS Cost Explorer | Visualize and analyze costs |
-| AWS Budgets | Set alerts and budgets |
-| Cost and Usage Report | Detailed billing data |
-| AWS Pricing Calculator | Estimate costs |
-| AWS Organizations + Consolidated Billing | Single bill for multiple accounts |
-| Resource Tags | Allocate costs by project/team |
+| AWS Cost Explorer | Visualize and analyze cost and usage |
+| AWS Budgets | Set custom budgets and receive alerts |
+| Cost and Usage Report (CUR) | Detailed billing data for analysis |
+| AWS Pricing Calculator | Estimate costs before deployment |
+| AWS Organizations + Consolidated Billing | Single bill across accounts; volume discounts |
+| Cost Allocation Tags | Attribute costs to projects, teams, or environments |
+| AWS Free Tier | 12-month free, Always Free, and Trials |
 
-**AWS Free Tier**: 12-month, Always Free, and Trials.
+## Task 4.3: Identify AWS technical resources and AWS Support options
 
-## 4.3 Support Plans
+| Support Plan | Key characteristics |
+|--------------|---------------------|
+| Basic | Free. Documentation, forums, limited Trusted Advisor |
+| Developer | Email support (business hours) |
+| Business | 24/7 phone + chat, faster response times |
+| Enterprise On-Ramp | Business features + limited TAM access |
+| Enterprise | 24/7 phone, dedicated Technical Account Manager (TAM), fastest response, Concierge, full Trusted Advisor |
 
-| Plan | Key Features |
-|------|--------------|
-| Basic | Free. Documentation, forums, Trusted Advisor (limited) |
-| Developer | Email support during business hours |
-| Business | 24/7 phone + chat, faster response |
-| Enterprise On-Ramp | Business + TAM access (limited) |
-| Enterprise | 24/7 phone, Technical Account Manager (TAM), fastest response, Concierge |
+**AWS Trusted Advisor**: Automated best-practice checks (cost, security, performance, fault tolerance, service limits). More checks available on higher support plans.
 
-**Trusted Advisor**: Best-practice checks (cost optimization, security, performance, fault tolerance, service limits). Full checks on Business+ plans.
-
-## Key Tips
-
+**Exam tips**:
+- Spot is the answer for maximum discount on interruptible workloads.
+- Consolidated Billing is a feature of AWS Organizations.
+- TAM is only available on Enterprise (and limited on Enterprise On-Ramp).
 - Always tag resources for cost allocation.
-- Use Spot for fault-tolerant / batch workloads (great for ML training).
-- Review Trusted Advisor regularly.
-- Consolidated Billing via Organizations helps with volume discounts.
