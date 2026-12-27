@@ -42,8 +42,9 @@ Amalgamated and refined from high-quality open-source notes, the official AWS ex
 │   ├── 02-security-and-compliance.md
 │   ├── 03-cloud-technology-and-services.md
 │   └── 04-billing-pricing-and-support.md
+├── must-know-concepts.md             # Highlighted: Lambda, S3, CLI, Billing, MCP Server
 ├── cheatsheet.md
-├── practice-questions.md             # Curated questions from analyzed Drive sets
+├── practice-questions.md
 ├── projects-for-ml-ai-aspirants.md
 ├── overlaps-with-aif-c01.md
 ├── interview-and-industry.md
@@ -57,7 +58,7 @@ Amalgamated and refined from high-quality open-source notes, the official AWS ex
 - Know the **Shared Responsibility Model** cold (shifts by service type: EC2 vs RDS vs Lambda/S3).
 - Understand **global infrastructure** (Regions, AZs, Edge Locations) and data residency.
 - Differentiate pricing models (especially EC2 On-Demand / Reserved / Spot / Savings Plans).
-- **For DS/ML/AI/DA aspirants**: Prioritize S3 (data lakes), Athena, Glue, Redshift, SageMaker, Bedrock, Kinesis, QuickSight, and related analytics/AI services under Task 3.7. See also `overlaps-with-aif-c01.md` and `interview-and-industry.md`.
+- **For DS/ML/AI/DA aspirants**: Prioritize **S3** (data lakes), **Lambda** (event-driven processing), Athena, Glue, Redshift, SageMaker, Bedrock, and related services. See `must-know-concepts.md` for focused coverage of Lambda, S3, AWS CLI, Billing, and the AWS MCP Server.
 
 ## Practice Questions
 

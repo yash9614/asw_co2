@@ -5,9 +5,11 @@
 
 ## Task 3.1: Define methods of deploying and operating in the AWS Cloud
 
-- Access methods: Management Console, CLI, SDKs, APIs.
+- Access methods: Management Console, **CLI**, SDKs, APIs.
 - Infrastructure as Code: AWS CloudFormation.
 - Deployment models: Cloud, Hybrid, On-premises.
+
+**AWS CLI** is the primary tool for scripting, automation, and day-to-day operations. See `must-know-concepts.md` for key commands and patterns.
 
 ## Task 3.2: Define the AWS global infrastructure
 
@@ -20,7 +22,7 @@
 | Service | Type / Use Case |
 |---------|-----------------|
 | Amazon EC2 | Virtual servers (IaaS) |
-| AWS Lambda | Serverless, event-driven compute |
+| **AWS Lambda** | **Serverless, event-driven compute** |
 | Amazon ECS / EKS | Containers |
 | AWS Fargate | Serverless containers |
 | AWS Elastic Beanstalk | Easy web application deployment |
@@ -30,6 +32,8 @@
 **EC2 purchasing options**: On-Demand, Reserved Instances, Spot (up to ~90% discount, interruptible — excellent for ML training), Savings Plans, Dedicated Hosts/Instances.
 
 **Instance families** (know high-level purpose): General purpose, Compute optimized, Memory optimized, Storage optimized, Accelerated computing (GPU — key for ML).
+
+**Lambda highlights**: Pay only for compute time, automatic scaling, event sources (S3, API Gateway, EventBridge, etc.), execution role for permissions. Common pattern: S3 event → Lambda processing.
 
 ## Task 3.4: Identify AWS database services
 
@@ -54,7 +58,7 @@
 
 | Service | Type | Key use cases |
 |---------|------|---------------|
-| Amazon S3 | Object | Data lakes, static websites, backups, ML datasets |
+| **Amazon S3** | **Object** | **Data lakes, static websites, backups, ML datasets** |
 | Amazon EBS | Block | EC2 boot volumes and persistent storage |
 | Amazon EFS | File | Shared file system across multiple EC2 instances |
 | Amazon FSx | File | Windows File Server / Lustre |
@@ -63,6 +67,8 @@
 | AWS Snow Family | Physical | Offline bulk data transfer / edge computing |
 
 **S3 storage classes**: Standard, Standard-IA, One Zone-IA, Intelligent-Tiering, Glacier Instant Retrieval, Glacier Flexible Retrieval, Glacier Deep Archive.
+
+**S3 is the foundation** of most data lakes and many serverless workflows (events can trigger Lambda).
 
 ## Task 3.7: Identify AWS AI/ML services and analytics services
 
@@ -83,7 +89,7 @@
 | Amazon EMR | Analytics | Big data processing (Hadoop / Spark) |
 | Amazon Redshift | Analytics | Cloud data warehouse |
 
-**Modern data/ML stack pattern**: S3 data lake → Glue / Athena / Redshift for analytics → SageMaker for modeling → QuickSight for visualization.
+**Modern data/ML stack pattern**: **S3 data lake** → Glue / Athena / Redshift for analytics → SageMaker for modeling → QuickSight for visualization. Lambda often sits in the middle for event-driven processing.
 
 ## Task 3.8: Identify services from other in-scope AWS service categories
 
@@ -99,5 +105,7 @@
 | Amazon CloudWatch | Management & Governance | Metrics, logs, alarms |
 | AWS CloudTrail | Management & Governance | API logging |
 | AWS Config | Management & Governance | Configuration tracking |
+
+**Note on emerging tools**: The **AWS MCP Server** (Model Context Protocol) gives AI agents secure access to AWS services. See `must-know-concepts.md` for details. It is increasingly relevant for AI-assisted development but is not a core exam topic for CLF-C02.
 
 **Exam tip**: Most Domain 3 questions are scenario-based — match the requirement (cost, latency, durability, serverless, real-time, etc.) to the correct service.
