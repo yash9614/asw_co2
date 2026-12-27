@@ -2,7 +2,7 @@
 
 **Production-ready, industry-standard study materials for the AWS Certified Cloud Practitioner exam (CLF-C02).**
 
-Amalgamated and refined from high-quality open-source notes and the official AWS exam guide. Optimized for clarity, exam relevance, and practical value for Data Science / ML / AI / Data Analytics aspirants. Complements the companion repo for **AWS Certified AI Practitioner (AIF-C01)**.
+Amalgamated and refined from high-quality open-source notes, the official AWS exam guide, and analyzed practice question sets. Optimized for clarity, exam relevance, and practical value for Data Science / ML / AI / Data Analytics aspirants. Complements the companion repo for **AWS Certified AI Practitioner (AIF-C01)**.
 
 ## Exam Overview
 
@@ -43,10 +43,10 @@ Amalgamated and refined from high-quality open-source notes and the official AWS
 │   ├── 03-cloud-technology-and-services.md
 │   └── 04-billing-pricing-and-support.md
 ├── cheatsheet.md
-├── practice-questions.md
+├── practice-questions.md             # Curated questions from analyzed Drive sets
 ├── projects-for-ml-ai-aspirants.md
-├── overlaps-with-aif-c01.md          # Cross-exam overlaps with AI Practitioner
-├── interview-and-industry.md          # Interview questions, industrial concepts, must-knows
+├── overlaps-with-aif-c01.md
+├── interview-and-industry.md
 ├── resources.md
 └── LICENSE
 ```
@@ -59,13 +59,17 @@ Amalgamated and refined from high-quality open-source notes and the official AWS
 - Differentiate pricing models (especially EC2 On-Demand / Reserved / Spot / Savings Plans).
 - **For DS/ML/AI/DA aspirants**: Prioritize S3 (data lakes), Athena, Glue, Redshift, SageMaker, Bedrock, Kinesis, QuickSight, and related analytics/AI services under Task 3.7. See also `overlaps-with-aif-c01.md` and `interview-and-industry.md`.
 
+## Practice Questions
+
+The `practice-questions.md` file contains cleaned, high-yield questions extracted and analyzed from the 8 practice sets (set-1.pdf – set-8.pdf) in the shared Google Drive folder. Approximately 245 questions were present across the sets. The repository version focuses on representative examples aligned to the four domains with clear explanations.
+
 ## Related Repository
 
 - Companion notes for **AWS Certified AI Practitioner (AIF-C01)**: [yash9614/asw_co1](https://github.com/yash9614/asw_co1)
 
 ## Disclaimer
 
-Educational materials only. Always cross-check with the official AWS exam guide and documentation. Not affiliated with Amazon Web Services.
+Educational materials only. Always cross-check with the official AWS exam guide and documentation. Not affiliated with Amazon Web Services. Practice questions are not official AWS exam content.
 
 **Official Exam Guide**: [AWS CLF-C02 Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html)
 
