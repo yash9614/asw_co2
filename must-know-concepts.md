@@ -6,7 +6,7 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 
 **What it is**: Object storage designed for durability, scalability, and low cost. Foundation of almost every data lake and many ML pipelines.
 
-**Key concepts for exam & industry**:
+**Key concepts for exam & industry** (full details in the [storage deep dive](deep-dives/storage.md)):
 - Buckets (global unique names) and objects (files + metadata).
 - Storage classes: Standard, Standard-IA, One Zone-IA, Intelligent-Tiering, Glacier Instant / Flexible / Deep Archive.
 - Lifecycle policies (automatically move or expire objects).
@@ -57,7 +57,7 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 - **AWS Pricing Calculator**: Estimate costs before deployment.
 - **AWS Organizations + Consolidated Billing**: Single bill across accounts + volume discounts + SCPs.
 - **Cost Allocation Tags**: Attribute costs to projects, teams, or environments.
-- **AWS Free Tier**: 12-month, Always Free, and Trials.
+- **AWS Free Tier**: Credit-based plans for new customers (up to 6 months on the Free plan), legacy 12-month offers, Always Free, and Trials. See [current Free Tier details](deep-dives/billing-and-support.md#aws-free-tier).
 
 **Pricing models to know cold**:
 - EC2: On-Demand, Reserved Instances, Spot, Savings Plans, Dedicated.
@@ -108,5 +108,7 @@ Focused coverage of high-frequency services and tools for the CLF-C02 exam **and
 3. Use the AWS CLI to list buckets, describe instances, and check identity (`sts get-caller-identity`).
 4. Set a Budget alert and explore Cost Explorer.
 5. (Optional) Connect an MCP-compatible client to the AWS MCP Server and run a simple AWS query through an agent.
+
+For a complete sequence with cost-safety and cleanup steps, use the [hands-on lab checklist](hands-on-labs.md).
 
 These concepts appear repeatedly on the CLF-C02 exam and form the foundation of almost every production data and AI workload on AWS. Pair with `high-yield-from-practice.md` and `comparisons.md` for maximum retention.

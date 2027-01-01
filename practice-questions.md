@@ -78,9 +78,11 @@ A company is preparing to launch a new product. The company expects a large incr
 
 **Answer: Use AWS Infrastructure Event Management (IEM) support.**
 
-AWS Infrastructure Event Management (IEM) is a benefit included with Enterprise Support. It provides proactive planning, architecture guidance, and operational support to help customers prepare for large-scale events.
+AWS Infrastructure Event Management (IEM) is a benefit included with Enterprise Support. Current AWS Support documentation also describes event support under **AWS Countdown**. It provides proactive planning, architecture guidance, and operational support to help customers prepare for large-scale events.
 
 ---
+
+For more practice, try the [80 scenario questions](practice-questions-scenarios.md).
 
 ## How to Use These Questions
 

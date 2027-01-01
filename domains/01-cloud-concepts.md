@@ -54,3 +54,5 @@ Core design principles:
 - Spot for interruptible / batch / ML training
 
 **Exam tip**: Questions often contrast traditional IT constraints with cloud benefits.
+
+**Go deeper**: [Cloud concepts, Well-Architected, CAF, and migration](../deep-dives/cloud-concepts-and-migration.md) · [Domain 1 practice questions](../practice-questions-scenarios.md#domain-1-cloud-concepts)

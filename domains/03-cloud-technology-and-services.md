@@ -86,7 +86,7 @@ flowchart TB
 | Amazon FSx | File | Windows File Server / Lustre |
 | S3 Glacier family | Archive | Long-term, infrequent access |
 | AWS Storage Gateway | Hybrid | Bridge on-premises to cloud storage |
-| AWS Snow Family | Physical | Offline bulk data transfer / edge computing |
+| AWS Snow Family (legacy) | Physical | Formerly offline bulk data transfer / edge computing; Snowball support ended in commercial Regions after December 31, 2026. See [current alternatives](../deep-dives/storage.md#aws-snow-family-retired-for-most-customers) |
 
 **S3 storage classes**: Standard, Standard-IA, One Zone-IA, Intelligent-Tiering, Glacier Instant Retrieval, Glacier Flexible Retrieval, Glacier Deep Archive.
 
@@ -140,3 +140,12 @@ flowchart LR
 **Note on emerging tools**: The **AWS MCP Server** (Model Context Protocol) gives AI agents secure access to AWS services. See `must-know-concepts.md` for details. It is increasingly relevant for AI-assisted development but is not a core exam topic for CLF-C02.
 
 **Exam tip**: Most Domain 3 questions are scenario-based — match the requirement (cost, latency, durability, serverless, real-time, etc.) to the correct service.
+
+**Go deeper**:
+- [Storage: S3, EBS, EFS, FSx, Storage Gateway, Snow Family](../deep-dives/storage.md)
+- [EC2, compute pricing, serverless, and containers](../deep-dives/compute-and-serverless.md)
+- [Global infrastructure, VPC, and network security](../deep-dives/networking-and-global-infrastructure.md)
+- [Databases, monitoring, AI/ML, and other services](../deep-dives/databases-monitoring-and-ai.md)
+- [Domain 3 practice questions](../practice-questions-scenarios.md#domain-3-cloud-technology-and-services)
+
+**Naming note**: The current exam guide calls these services **Amazon SageMaker AI** and **Amazon Quick** (business intelligence, formerly Amazon QuickSight; now branded AWS Quick). See [Changes and naming to know](../study-guide.md#changes-and-naming-to-know).
