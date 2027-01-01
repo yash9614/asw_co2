@@ -25,22 +25,25 @@
 | AWS Pricing Calculator | Estimate costs before deployment |
 | AWS Organizations + Consolidated Billing | Single bill across accounts; volume discounts |
 | Cost Allocation Tags | Attribute costs to projects, teams, or environments |
-| AWS Free Tier | 12-month free, Always Free, and Trials |
+| AWS Free Tier | New customers: credit-based Free plan for up to 6 months or a Paid plan with credits. Legacy accounts: 12-month free offers. Always Free and Trials also exist |
 
 ## Task 4.3: Identify AWS technical resources and AWS Support options
 
 | Support Plan | Key characteristics |
 |--------------|---------------------|
-| Basic | Free. Documentation, forums, limited Trusted Advisor |
-| Developer | Email support (business hours) |
-| Business | 24/7 phone + chat, faster response times |
-| Enterprise On-Ramp | Business features + limited TAM access |
-| Enterprise | 24/7 phone, dedicated Technical Account Manager (TAM), fastest response, Concierge, full Trusted Advisor |
+| Basic | Free. Account and billing support, documentation, AWS re:Post, core Trusted Advisor checks |
+| AWS Business Support+ | 24/7 phone, web, and chat support; contextual AI assistance; full Trusted Advisor checks; Support API |
+| Enterprise Support | Designated Technical Account Manager (TAM), faster critical response, proactive guidance |
+| Unified Operations | Mission-critical workloads; designated TAM and Domain Specialist Engineers, continuous proactive support |
+
+Developer Support, Business Support, and Enterprise On-Ramp were discontinued on January 1, 2027, except in AWS GovCloud (US). Older practice questions may still mention them. See [AWS Support plans](https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html).
 
 **AWS Trusted Advisor**: Automated best-practice checks (cost, security, performance, fault tolerance, service limits). More checks available on higher support plans.
 
 **Exam tips**:
 - Spot is the answer for maximum discount on interruptible workloads.
 - Consolidated Billing is a feature of AWS Organizations.
-- TAM is only available on Enterprise (and limited on Enterprise On-Ramp).
+- A designated TAM is included with Enterprise Support and Unified Operations.
 - Always tag resources for cost allocation.
+
+**Go deeper**: [Billing, pricing, and support](../deep-dives/billing-and-support.md) · [EC2 purchasing options](../deep-dives/compute-and-serverless.md#purchasing-options) · [Domain 4 practice questions](../practice-questions-scenarios.md#domain-4-billing-pricing-and-support)

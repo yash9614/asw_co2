@@ -22,7 +22,8 @@ Recurring patterns and trap answers extracted from the analyzed practice questio
 - Picking Reserved Instances when the workload is unpredictable (On-Demand or Spot is better).
 - Selecting a managed database when the scenario requires full OS control (EC2 + self-managed).
 - Confusing CloudTrail (API logging) with CloudWatch (metrics/logs) or Config (configuration tracking).
-- Assuming all Free Tier is 12 months (some services are Always Free).
+- Assuming all Free Tier is 12 months (some services are Always Free, and new customers now receive a credit-based Free plan).
+- Relying on older material for support plans or Snow devices; see [Changes and naming to know](study-guide.md#changes-and-naming-to-know).
 
 ## Recommended Focus Order (from practice volume)
 

@@ -12,6 +12,8 @@ These tables appear frequently in practice questions and real-exam scenarios.
 | Rules | Allow rules only | Allow and Deny rules |
 | Best for | Primary instance-level control | Additional subnet-level filtering |
 
+**More detail**: New security groups deny inbound traffic and allow outbound traffic; the default network ACL allows all traffic, whereas a newly created custom network ACL denies all traffic. See [Security groups vs network ACLs in detail](deep-dives/networking-and-global-infrastructure.md#security-groups-vs-network-acls).
+
 ## S3 Storage Classes (Common Exam Distinctions)
 
 | Class | Access Frequency | Retrieval | Cost | Typical Use |
@@ -53,3 +55,9 @@ These tables appear frequently in practice questions and real-exam scenarios.
 | Graph relationships | Neptune |
 
 These tables complement the domain notes. Always cross-check current AWS documentation for the latest limits and features.
+
+## Further Comparison Details
+
+- [S3 storage classes, encryption, and replication](deep-dives/storage.md)
+- [EC2 purchasing options, including capacity reservations](deep-dives/compute-and-serverless.md#purchasing-options)
+- [Shared responsibility across more service types](deep-dives/security-and-iam.md#shared-responsibility-by-service-type)

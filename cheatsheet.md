@@ -44,8 +44,9 @@
 - Artifact = Compliance reports
 
 ## Support Plans
-Basic → Developer → Business → Enterprise On-Ramp → Enterprise  
-TAM = Enterprise (full)
+Basic → Business Support+ → Enterprise Support → Unified Operations  
+Designated TAM = Enterprise Support and Unified Operations  
+Legacy plans (discontinued January 1, 2027, except GovCloud): Developer, Business, Enterprise On-Ramp
 
 ## Data / ML Stack (for aspirants)
 **S3 (data lake) → Glue / Athena / Redshift → SageMaker → QuickSight**

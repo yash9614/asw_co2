@@ -82,3 +82,5 @@ flowchart LR
 ```
 
 **Exam tip**: Almost every security question tests either the Shared Responsibility Model or "which service does X".
+
+**Go deeper**: [Shared responsibility, IAM, and security](../deep-dives/security-and-iam.md) · [Security groups vs network ACLs](../deep-dives/networking-and-global-infrastructure.md#security-groups-vs-network-acls) · [Domain 2 practice questions](../practice-questions-scenarios.md#domain-2-security-and-compliance)

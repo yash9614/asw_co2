@@ -82,4 +82,6 @@ flowchart TB
     Private --> Endpoint[VPC Endpoint to S3]
 ```
 
+See the [study guide](study-guide.md#mind-maps-of-services-by-domain) for more detailed service mind maps for each domain.
+
 See `comparisons.md` for detailed tables, domain notes for service-specific diagrams, and `must-know-concepts.md` for high-frequency items.
